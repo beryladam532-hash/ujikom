@@ -1,7 +1,9 @@
 <?php
-// PHP LOGIN
+// Halaman login admin RajutKu.
+// Memulai sesi pengguna agar status login bisa disimpan.
 session_start();
 
+// Cek apakah form login sudah dikirim.
 if(isset($_POST['login'])){
 
     $username = $_POST['username'];

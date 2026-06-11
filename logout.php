@@ -1,6 +1,8 @@
 <?php
+// Memulai sesi untuk menghapus data login saat logout.
 session_start();
 
+// Cek apakah pengguna benar-benar ingin logout.
 if (isset($_GET['confirm']) && $_GET['confirm'] == '1') {
     session_unset();
     session_destroy();

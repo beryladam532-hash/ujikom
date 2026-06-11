@@ -1,6 +1,9 @@
 <?php
+// Memulai sesi pengguna untuk mengenali status login.
 session_start();
 ?>
+
+<!-- Halaman testimoni dan rating pelanggan -->
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -8,27 +11,139 @@ session_start();
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Testimoni & Rating - RajutKu</title>
 <style>
-  *{box-sizing:border-box;font-family:Arial,sans-serif;}
-  body{margin:0;background:linear-gradient(135deg,#fff5f8,#efe2ff);min-height:100vh;display:flex;flex-direction:column;}
-  main{flex:1;padding:30px 16px 50px;}
-  .container{max-width:1100px;margin:0 auto;}
-  .hero{text-align:center;margin-bottom:24px;}
-  .hero h1{color:#8a2be2;font-size:clamp(1.8rem, 5vw, 2.6rem);margin-bottom:10px;}
-  .hero p{color:#555;max-width:800px;margin:0 auto;line-height:1.5;}
-  .summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:24px 0 30px;}
-  .box{background:white;border-radius:18px;padding:18px;box-shadow:0 8px 18px rgba(0,0,0,.08);text-align:center;}
-  .box h3{margin:6px 0;color:#8a2be2;font-size:1.2rem;}
-  .big{font-size:2rem;font-weight:700;color:#ff69b4;}
-  .stars{color:#ffb703;font-size:1.1rem;letter-spacing:2px;}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;}
-  .card{background:white;border-radius:18px;padding:18px;box-shadow:0 8px 18px rgba(0,0,0,.08);}
-  .card .name{font-weight:700;color:#8a2be2;margin-bottom:6px;}
-  .card .rating{color:#ffb703; margin-bottom:8px;}
-  .card p{color:#555;line-height:1.5;margin:0;}
-  .badge{display:inline-block;margin-top:8px;padding:6px 10px;border-radius:999px;background:#f3e8ff;color:#8a2be2;font-size:.9rem;font-weight:700;}
-  .cta{text-align:center;margin-top:24px;}
-  .btn{display:inline-block;background:#8a2be2;color:#fff;text-decoration:none;padding:12px 18px;border-radius:10px;font-weight:700;}
-  .btn:hover{background:#6f1bb8;}
+  * {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background: linear-gradient(135deg, #fff5f8, #efe2ff);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  main {
+    flex: 1;
+    padding: 30px 16px 50px;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .hero {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  .hero h1 {
+    color: #8a2be2;
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+    margin-bottom: 10px;
+  }
+
+  .hero p {
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.5;
+  }
+
+  .summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 24px 0 30px;
+  }
+
+  .box {
+    background: white;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .08);
+    text-align: center;
+  }
+
+  .box h3 {
+    margin: 6px 0;
+    color: #8a2be2;
+    font-size: 1.2rem;
+  }
+
+  .big {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ff69b4;
+  }
+
+  .stars {
+    color: #ffb703;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+  }
+
+  .card {
+    background: white;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .08);
+  }
+
+  .card .name {
+    font-weight: 700;
+    color: #8a2be2;
+    margin-bottom: 6px;
+  }
+
+  .card .rating {
+    color: #ffb703;
+    margin-bottom: 8px;
+  }
+
+  .card p {
+    color: #555;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  .badge {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #f3e8ff;
+    color: #8a2be2;
+    font-size: .9rem;
+    font-weight: 700;
+  }
+
+  .cta {
+    text-align: center;
+    margin-top: 24px;
+  }
+
+  .btn {
+    display: inline-block;
+    background: #8a2be2;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: 700;
+  }
+
+  .btn:hover {
+    background: #6f1bb8;
+  }
 </style>
 </head>
 <body>
@@ -42,11 +157,13 @@ session_start();
       </section>
 
       <section class="summary">
+
         <article class="box">
           <div class="big">4.9/5</div>
           <h3>Rating Rata-rata</h3>
           <div class="stars">★★★★★</div>
         </article>
+
         <article class="box">
           <div class="big">120+</div>
           <h3>Ulasan Pelanggan</h3>
@@ -60,6 +177,7 @@ session_start();
       </section>
 
       <section class="grid">
+
         <article class="card">
           <div class="name">M*****</div>
           <div class="rating">★★★★★</div>

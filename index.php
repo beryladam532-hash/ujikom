@@ -1,6 +1,9 @@
 <?php
+// Memulai sesi pengguna untuk mengenali status login.
 session_start();
 ?>
+
+<!-- Halaman utama website RajutKu -->
 <!DOCTYPE html>
 <html>
 <head>
@@ -284,13 +287,13 @@ Boneka mungil yang lucu dan cocok dijadikan koleksi ataupun hadiah.
 Testimoni Pelanggan
 </h2><div class="cards"><div class="card">
 <p>"Bonekanya lucu banget dan jahitannya rapi!"</p>
-<strong>- Nabila</strong>
+<strong>- N*****</strong>
 </div><div class="card">
 <p>"Produknya sesuai foto dan kualitasnya bagus."</p>
-<strong>- Salsa</strong>
+<strong>- S*****</strong>
 </div><div class="card">  
 <p>"Cocok banget buat hadiah ulang tahun."</p>
-<strong>- Rani</strong>
+<strong>- R***</strong>
 </div></div>
 
 <section style="padding:20px 20px 40px; text-align:center; max-width:900px; margin:0 auto;">
@@ -299,20 +302,7 @@ Testimoni Pelanggan
   <a href="testimoni_rating.php" class="btn">Lihat Semua Testimoni & Rating</a>
 </section>
 
-<footer class="site-footer">
-  <div class="footer-inner">
-    <h3>RajutKu</h3>
-    <p>Handmade Crochet Store</p>
-    <div class="social-links">
-      <a href="https://wa.me/628979003750" target="_blank">WhatsApp</a>
-      <a href="https://instagram.com/agnes_ameliaaaa" target="_blank">Instagram</a>
-      <a href="https://www.facebook.com/" target="_blank">Facebook</a>
-      <a href="https://www.tiktok.com/" target="_blank">TikTok</a>
-    </div>
-    <p class="copyright">&copy; 2026 RajutKu | Handmade Crochet Store</p>
-  </div>
-</footer>
-
+ <?php include 'includes/footer.php'; ?>
 <script>
 
 function scrollProducts(direction){

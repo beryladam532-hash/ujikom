@@ -1,7 +1,11 @@
 <?php
+// Memulai sesi pengguna untuk menyimpan status login.
 session_start();
 
+// Variabel untuk menampung pesan notifikasi.
 $message = "";
+
+// Cek apakah tombol daftar sudah ditekan.
 
 if (isset($_POST['register'])) {
 

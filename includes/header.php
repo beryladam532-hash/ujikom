@@ -1,8 +1,10 @@
 <?php
-
-
+// Menentukan halaman aktif untuk memberi highlight pada menu.
 $currentPage = basename($_SERVER['PHP_SELF']);
-?><style>
+?>
+
+<!-- Style untuk tampilan navbar -->
+<style>
 
 .navbar{
 background:#8a2be2;
